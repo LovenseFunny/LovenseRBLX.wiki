@@ -1,1 +1,13 @@
-Welcome to the LovenseRBLX wiki!
+LovenseRBLX is a Lovense API wrapper written in Roblox Lua!
+
+Functions and their usage can be seen below.
+
+```lua
+Lovense.GetToys() -- Returns connected toy data
+
+Lovense.GetBattery() -- Returns the amount of battery left
+
+Lovense.Vibrate(Speed, Length) -- Vibrates at a certain speed for the specified amount of seconds.
+
+Lovense.Rotate(Speed, Length) -- Rotates at a certain speed for the specified amount of seconds.
+```
