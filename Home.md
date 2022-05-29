@@ -3,6 +3,8 @@ LovenseRBLX is a Lovense API wrapper written in Roblox Lua!
 Functions and their usage can be seen below.
 
 ```lua
+Lovense.debugmode = false -- Shows http output, false by default
+
 Lovense.GetToys() -- Returns connected toy data
 
 Lovense.GetBattery() -- Returns the amount of battery left
