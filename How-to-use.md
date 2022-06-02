@@ -1,11 +1,14 @@
-Using this is quite simple.
+UPDATE: The Lovense domain is automatically obtained now.
 
-All you have to do is find the Lovense domain & port in your Lovense Connect mobile app, and set that to the host in your script.
-To get your domain & port, simply tap the green shield icon in the [top right](https://cdn.discordapp.com/attachments/830861355410128906/980595991986176060/Capture.PNG)
+All you have to do is have Lovense Connect open on your iPhone or Android now. 
 
-You should get something that looks like https://127-0-0-1.lovense.club:30010 ;
-Replace the "https" with "http" and the "30010" with "20010"
+> Usage Example
+```lua
+local Lovense = loadstring(game:HttpGet('https://raw.githubusercontent.com/imLyssa/LovenseRBLX/main/Lovense.lua'))()
+Lovense.debugmode = false; -- Set to true for debug output in console
+Lovense.AutoObtainHost = true; -- True by default. Can be omitted
+Lovense.Host = "https://127-0-0-1.lovense.club:30010"; -- Only use this if you're having issues with auto obtain, otherwise remove
 
-Now set that as your host (using Lovense.host = "") and you're good to go!
-
-This will be automatically obtained in the future.
+Lovense.Vibrate(10,5); -- Vibrates at 10 speed for 5 seconds
+Lovense.Rotate(10,5); -- Rotates at 10 speed for 5 seconds
+```
