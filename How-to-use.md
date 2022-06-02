@@ -1,6 +1,4 @@
-UPDATE: The Lovense domain is automatically obtained now.
-
-All you have to do is have Lovense Connect open on your iPhone or Android now. 
+All you have to do is download / open the Lovense Connect app on iPhone or Android. If you have a toy connected, LovenseRBLX should detect it on execution. Now you're good to go!
 
 > Usage Example
 ```lua
