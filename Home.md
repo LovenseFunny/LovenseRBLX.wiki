@@ -3,11 +3,15 @@ LovenseRBLX is a Lovense API wrapper written in Roblox Lua!
 Functions, variables, and their usage can be seen below.
 
 ```lua
+-- [VARIABLES]
+
 Lovense.debugmode = false -- Shows http output, false by default
 
 Lovense.AutoObtainHost = true -- Obtains Lovense domain automatically, true by default
 
 Lovense.Host = "" -- Not required & only for testing, set AutoObtainHost to false before setting this
+
+-- [FUNCTIONS]
 
 Lovense.GetToyInfo() -- Returns connected toy data
 
