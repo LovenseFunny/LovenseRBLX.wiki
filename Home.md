@@ -5,6 +5,10 @@ Functions and their usage can be seen below.
 ```lua
 Lovense.debugmode = false -- Shows http output, false by default
 
+Lovense.AutoObtainHost = true -- Obtains Lovense domain automatically, true by default
+
+Lovense.Host = "" -- Not required & only for testing, set AutoObtainHost to false before setting this
+
 Lovense.GetToyInfo() -- Returns connected toy data
 
 Lovense.GetHost() -- Returns your Lovense domain & port
