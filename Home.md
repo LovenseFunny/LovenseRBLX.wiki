@@ -19,7 +19,7 @@ Lovense.GetHost() -- Returns your Lovense domain & port
 
 Lovense.GetBattery() -- Returns the amount of battery left
 
-Lovense.Vibrate(Speed, Length) -- Vibrates at a certain speed for the specified amount of seconds.
+Lovense.Vibrate(Speed, Length) -- Vibrates at a certain intensity / speed for the specified amount of seconds.
 
-Lovense.Rotate(Speed, Length) -- Rotates at a certain speed for the specified amount of seconds.
+Lovense.Rotate(Speed, Length) -- Rotates at a certain intensity / speed for the specified amount of seconds.
 ```
