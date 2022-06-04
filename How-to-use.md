@@ -2,7 +2,7 @@ All you have to do is download / open the Lovense Connect app on iPhone or Andro
 
 > Usage Example
 ```lua
-local Lovense = loadstring(game:HttpGet('https://raw.githubusercontent.com/imLyssa/LovenseRBLX/main/Lovense.lua'))()
+local Lovense = loadstring(game:HttpGet('https://raw.githubusercontent.com/LovenseFunny/LovenseRBLX/main/Lovense.lua'))()
 Lovense.debugmode = false; -- Set to true for debug output in console
 Lovense.AutoObtainHost = true; -- True by default. Can be omitted
 -- Lovense.Host = "https://127-0-0-1.lovense.club:30010"; -- Only use this if you're having issues with auto obtain, otherwise remove
